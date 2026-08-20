@@ -2,7 +2,7 @@
 
 AI Systems Leader building from GPU kernels to production AI products.
 
-Currently leading AI R&D at a stealth AI-for-science startup in Cambridge, MA. Previously at NVIDIA (GPU kernel optimization, CuTile programming model), IBM Research (Watson Code Assistant, Summit/Sierra supercomputers), and Pacific Northwest National Laboratory (GEMS graph engine → Trovares spinoff). Adjunct Professor at NYU Courant, where I created the first graduate course on HPC for Machine Learning.
+Currently leading AI R&D at Physical Superintelligence PBC Cambridge, MA. Previously at NVIDIA (GPU kernel optimization, CuTile programming model), IBM Research (Watson Code Assistant, Summit/Sierra supercomputers), and Pacific Northwest National Laboratory (GEMS graph engine → Trovares spinoff). Adjunct Professor at NYU Courant, where I created the first graduate course on HPC for Machine Learning.
 
 Ph.D. in Computer Architecture from UPC Barcelona. 30+ publications, 15+ patents, 1,260+ citations.
 
